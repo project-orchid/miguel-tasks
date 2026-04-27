@@ -1,0 +1,523 @@
+[
+  {
+    "id": 42,
+    "text": "Lathrop — directories + SEO for Fede",
+    "tag": "lathrop",
+    "done": true,
+    "min": 120,
+    "deadline": null,
+    "day": "2026-04-23",
+    "note": null
+  },
+  {
+    "id": 34,
+    "text": "Send website preview",
+    "tag": "orchid",
+    "done": true,
+    "min": 120,
+    "deadline": null,
+    "day": "2026-04-21",
+    "note": "after Karpathy — use Reach Out engine"
+  },
+  {
+    "id": 52,
+    "text": "Review material from aunt + friend",
+    "tag": "orchid",
+    "done": false,
+    "min": 60,
+    "deadline": null,
+    "day": "2026-04-23",
+    "note": "need Karpathy system set up first"
+  },
+  {
+    "id": 53,
+    "text": "Create proposals for aunt + friend",
+    "tag": "orchid",
+    "done": false,
+    "min": 120,
+    "deadline": null,
+    "day": "2026-04-23",
+    "note": null
+  },
+  {
+    "id": 6,
+    "text": "Find CPA/accountant — $25K IRS fine risk",
+    "tag": "solisca",
+    "done": false,
+    "min": 60,
+    "deadline": "2026-04-15",
+    "day": null,
+    "note": "contacted Alejandro — follow up"
+  },
+  {
+    "id": 50,
+    "text": "Solisca ops + dashboard",
+    "tag": "solisca",
+    "done": false,
+    "min": 120,
+    "deadline": null,
+    "day": "2026-04-26",
+    "note": "daily — first thing, realistically 2h",
+    "recurring": "daily"
+  },
+  {
+    "id": 7,
+    "text": "Immigration lawyer — get one more quote",
+    "tag": "solisca",
+    "done": false,
+    "min": 30,
+    "deadline": "2026-04-15",
+    "day": null,
+    "note": "self-imposed: engage by mid-April, done by end of May"
+  },
+  {
+    "id": 202,
+    "text": "Pitch Extras to Camila reach out about warm lead",
+    "tag": "orchid",
+    "done": false,
+    "min": null,
+    "deadline": null,
+    "day": null,
+    "note": null
+  },
+  {
+    "id": 51,
+    "text": "Reach out to CPA — coordinate call",
+    "tag": "solisca",
+    "done": false,
+    "min": 15,
+    "deadline": null,
+    "day": null,
+    "note": null
+  },
+  {
+    "id": 2,
+    "text": "Orchid outreach — follow up warm leads",
+    "tag": "orchid",
+    "done": false,
+    "min": 45,
+    "deadline": null,
+    "day": null,
+    "note": "Maria + Sarah Junaid — ongoing"
+  },
+  {
+    "id": 4,
+    "text": "Skool community — cancel or commit",
+    "tag": "orchid",
+    "done": false,
+    "min": 30,
+    "deadline": null,
+    "day": null,
+    "note": "bleeding $ monthly — decide this week"
+  },
+  {
+    "id": 16,
+    "text": "Sort out visa",
+    "tag": "personal",
+    "done": false,
+    "min": null,
+    "deadline": "2026-05-31",
+    "day": null,
+    "note": "expires Sep — mid-Apr engage, end-May finish"
+  },
+  {
+    "id": 3,
+    "text": "projectorchid.co website updates",
+    "tag": "orchid",
+    "done": false,
+    "min": 180,
+    "deadline": null,
+    "day": null,
+    "note": "big task — schedule a half-day"
+  },
+  {
+    "id": 18,
+    "text": "Call VW Customer Care — Tiguan goodwill case",
+    "tag": "personal",
+    "done": false,
+    "min": 20,
+    "deadline": null,
+    "day": null,
+    "note": "1 month overdue — just call"
+  },
+  {
+    "id": 200,
+    "text": "Solisca Expenses",
+    "tag": "solisca",
+    "done": false,
+    "min": 60,
+    "deadline": null,
+    "day": "2026-04-28",
+    "note": "Remainder of Claude API, Claude Code + Shipping + check all"
+  },
+  {
+    "id": 204,
+    "text": "Check water filter and replace",
+    "tag": "personal",
+    "done": false,
+    "min": null,
+    "deadline": null,
+    "day": null,
+    "note": null
+  },
+  {
+    "id": 205,
+    "text": "Buy flight to Denver",
+    "tag": "personal",
+    "done": true,
+    "min": null,
+    "deadline": null,
+    "day": "2026-04-22",
+    "note": null
+  },
+  {
+    "id": 22,
+    "text": "Solisca Communications",
+    "tag": "solisca",
+    "done": true,
+    "min": 30,
+    "deadline": null,
+    "day": "2026-04-14",
+    "note": "part of 1h focused block"
+  },
+  {
+    "id": 31,
+    "text": "Solisca ops + dashboard update",
+    "tag": "solisca",
+    "done": true,
+    "min": 30,
+    "deadline": null,
+    "day": "2026-04-14",
+    "note": "part of 1h focused block"
+  },
+  {
+    "id": 30,
+    "text": "Ship Blanco + Cristalino to Monkey Thief",
+    "tag": "solisca",
+    "done": true,
+    "min": 30,
+    "deadline": "2026-04-18",
+    "day": "2026-04-14",
+    "note": "they need it by Saturday"
+  },
+  {
+    "id": 32,
+    "text": "Lathrop — directories + SEO for Fede",
+    "tag": "lathrop",
+    "done": true,
+    "min": 120,
+    "deadline": null,
+    "day": "2026-04-14",
+    "note": "after gym"
+  },
+  {
+    "id": 40,
+    "text": "Solisca ops + dashboard",
+    "tag": "solisca",
+    "done": true,
+    "min": 90,
+    "deadline": null,
+    "day": "2026-04-14",
+    "note": "daily"
+  },
+  {
+    "id": 37,
+    "text": "Meet with aunt about her project",
+    "tag": "personal",
+    "done": true,
+    "min": 120,
+    "deadline": null,
+    "day": "2026-04-15",
+    "note": "3:30pm"
+  },
+  {
+    "id": 21,
+    "text": "Family arrives — 8 people, 1 week",
+    "tag": "personal",
+    "done": true,
+    "min": null,
+    "deadline": "2026-03-26",
+    "day": "2026-03-26",
+    "note": "through Wed 4/1"
+  },
+  {
+    "id": 5,
+    "text": "Solisca follow-up",
+    "tag": "solisca",
+    "done": true,
+    "min": 60,
+    "deadline": null,
+    "day": "2026-03-25",
+    "note": "30-60 min block"
+  },
+  {
+    "id": 9,
+    "text": "Lathrop SEO session w/ Fede",
+    "tag": "lathrop",
+    "done": true,
+    "min": 90,
+    "deadline": null,
+    "day": "2026-03-25",
+    "note": "morning — Spanish content strategy"
+  },
+  {
+    "id": 13,
+    "text": "Target stuff to organize apartment",
+    "tag": "personal",
+    "done": true,
+    "min": 60,
+    "deadline": null,
+    "day": "2026-03-25",
+    "note": null
+  },
+  {
+    "id": 11,
+    "text": "Buy plants & flowers",
+    "tag": "personal",
+    "done": true,
+    "min": 60,
+    "deadline": null,
+    "day": "2026-03-25",
+    "note": null
+  },
+  {
+    "id": 12,
+    "text": "Clean apartment",
+    "tag": "personal",
+    "done": true,
+    "min": 90,
+    "deadline": null,
+    "day": "2026-03-25",
+    "note": "before family arrives Thu"
+  },
+  {
+    "id": 1,
+    "text": "Orchid deep work — morning window",
+    "tag": "orchid",
+    "done": true,
+    "min": 120,
+    "deadline": null,
+    "day": "2026-03-26",
+    "note": "work before family activities"
+  },
+  {
+    "id": 201,
+    "text": "Flight stuff",
+    "tag": "personal",
+    "done": true,
+    "min": null,
+    "deadline": null,
+    "day": "2026-04-16",
+    "note": null
+  },
+  {
+    "id": 35,
+    "text": "Research + sign Solisca stock agreement",
+    "tag": "solisca",
+    "done": true,
+    "min": 60,
+    "deadline": null,
+    "day": "2026-04-16",
+    "note": null
+  },
+  {
+    "id": 41,
+    "text": "Pack",
+    "tag": "personal",
+    "done": true,
+    "min": 30,
+    "deadline": null,
+    "day": "2026-04-16",
+    "note": null
+  },
+  {
+    "id": 36,
+    "text": "Shop for clothes",
+    "tag": "personal",
+    "done": true,
+    "min": 150,
+    "deadline": null,
+    "day": "2026-04-16",
+    "note": "things I might be missing"
+  },
+  {
+    "id": 14,
+    "text": "Personal taxes — FreeTaxUSA",
+    "tag": "personal",
+    "done": true,
+    "min": 120,
+    "deadline": "2026-04-15",
+    "day": null,
+    "note": "don't leave until last week"
+  },
+  {
+    "id": 17,
+    "text": "Call Alaska Airlines — Los Cabos flight",
+    "tag": "personal",
+    "done": true,
+    "min": 15,
+    "deadline": "2026-04-18",
+    "day": null,
+    "note": "ticket is for Apr 18"
+  },
+  {
+    "id": 15,
+    "text": "Property taxes — check deadline",
+    "tag": "personal",
+    "done": true,
+    "min": 15,
+    "deadline": null,
+    "day": null,
+    "note": null
+  },
+  {
+    "id": 8,
+    "text": "Lathrop — publish SEO posts",
+    "tag": "lathrop",
+    "done": true,
+    "min": 120,
+    "deadline": null,
+    "day": null,
+    "note": "2+ wks behind"
+  },
+  {
+    "id": 19,
+    "text": "Plan family activities",
+    "tag": "personal",
+    "done": true,
+    "min": 30,
+    "deadline": "2026-03-27",
+    "day": null,
+    "note": "chill, budget-friendly: beach, hikes, food trucks"
+  },
+  {
+    "id": 10,
+    "text": "Water heater — TaskRabbit",
+    "tag": "personal",
+    "done": true,
+    "min": null,
+    "deadline": null,
+    "day": "2026-03-24",
+    "note": null
+  },
+  {
+    "id": 100,
+    "text": "Book TaskRabbit for water heater",
+    "tag": "personal",
+    "done": true,
+    "min": null,
+    "deadline": null,
+    "day": null,
+    "note": null
+  },
+  {
+    "id": 101,
+    "text": "Deliver Be-Toro website to Camila",
+    "tag": "orchid",
+    "done": true,
+    "min": null,
+    "deadline": null,
+    "day": null,
+    "note": null
+  },
+  {
+    "id": 102,
+    "text": "Text friends for CPA recs",
+    "tag": "solisca",
+    "done": true,
+    "min": null,
+    "deadline": null,
+    "day": null,
+    "note": null
+  },
+  {
+    "id": 103,
+    "text": "Contact Alejandro (CPA)",
+    "tag": "solisca",
+    "done": true,
+    "min": null,
+    "deadline": null,
+    "day": null,
+    "note": null
+  },
+  {
+    "id": 104,
+    "text": "Javier call — production, samples, docs",
+    "tag": "solisca",
+    "done": true,
+    "min": null,
+    "deadline": null,
+    "day": null,
+    "note": null
+  },
+  {
+    "id": 105,
+    "text": "Solisca call — 9pm",
+    "tag": "solisca",
+    "done": true,
+    "min": null,
+    "deadline": null,
+    "day": "2026-03-24",
+    "note": null
+  },
+  {
+    "id": 106,
+    "text": "Orchid deep work — PDP automation handoff",
+    "tag": "orchid",
+    "done": true,
+    "min": null,
+    "deadline": null,
+    "day": "2026-03-24",
+    "note": null
+  },
+  {
+    "id": 107,
+    "text": "Solisca dashboard updates",
+    "tag": "solisca",
+    "done": true,
+    "min": null,
+    "deadline": null,
+    "day": "2026-03-24",
+    "note": null
+  },
+  {
+    "id": 38,
+    "text": "Karpathy-style AI brain / central hub",
+    "tag": "orchid",
+    "done": true,
+    "min": 180,
+    "deadline": null,
+    "day": "2026-04-21",
+    "note": "incorporate Reach Out engine"
+  },
+  {
+    "id": 33,
+    "text": "Website proposal for Fede",
+    "tag": "lathrop",
+    "done": true,
+    "min": 60,
+    "deadline": null,
+    "day": "2026-04-21",
+    "note": null
+  },
+  {
+    "id": 203,
+    "text": "Attend Hormozi Roberts Event",
+    "tag": "orchid",
+    "done": true,
+    "min": null,
+    "deadline": null,
+    "day": "2026-04-20",
+    "note": null
+  },
+  {
+    "id": 206,
+    "text": "Pay fucking Franchise Tax Fee",
+    "tag": "",
+    "done": true,
+    "min": null,
+    "deadline": null,
+    "day": "2026-04-22",
+    "note": null
+  }
+]
